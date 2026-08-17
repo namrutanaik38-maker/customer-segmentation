@@ -1,0 +1,401 @@
+CustomerID,CustomerName,Age,Gender,Segment,Region,SignupDate,State
+CUST0001,Vihaan Sharma,56,Female,Corporate,East,2024-05-15,Bihar
+CUST0002,Ishaan Singh,46,Male,Consumer,Central,2024-12-04,Uttar Pradesh
+CUST0003,Krishna Iyer,32,Male,Consumer,South,2024-02-11,Tamil Nadu
+CUST0004,Vihaan Pillai,60,Female,Corporate,North,2024-03-21,Punjab
+CUST0005,Aditya Chauhan,25,Female,Consumer,West,2024-05-02,Goa
+CUST0006,Vivaan Sharma,38,Female,Small Business,West,2024-03-29,Rajasthan
+CUST0007,Aditya Patel,56,Male,Corporate,East,2024-10-09,Bihar
+CUST0008,Krishna Bose,36,Male,Consumer,West,2024-02-08,Goa
+CUST0009,Priya Sharma,40,Male,Corporate,Central,2024-03-21,Uttar Pradesh
+CUST0010,Anika Patel,28,Male,Consumer,Central,2024-01-02,Chhattisgarh
+CUST0011,Anika Chauhan,28,Male,Corporate,East,2024-07-28,Jharkhand
+CUST0012,Krishna Malhotra,41,Female,Corporate,Central,2024-08-18,Chhattisgarh
+CUST0013,Riya Rao,53,Male,Consumer,South,2024-12-18,Tamil Nadu
+CUST0014,Aarav Nair,57,Female,Consumer,East,2024-10-31,Jharkhand
+CUST0015,Myra Mehta,41,Male,Small Business,South,2024-08-28,Andhra Pradesh
+CUST0016,Ishaan Iyer,20,Female,Consumer,North,2024-05-29,Punjab
+CUST0017,Reyansh Mehta,39,Male,Consumer,South,2024-01-17,Tamil Nadu
+CUST0018,Vihaan Gupta,19,Male,Consumer,North,2024-04-28,Uttarakhand
+CUST0019,Ira Reddy,41,Female,Consumer,North,2024-05-27,Delhi
+CUST0020,Diya Joshi,61,Male,Consumer,South,2024-12-27,Kerala
+CUST0021,Priya Rao,47,Male,Consumer,East,2024-05-24,Bihar
+CUST0022,Vivaan Malhotra,55,Female,Consumer,Central,2024-12-25,Madhya Pradesh
+CUST0023,Anika Reddy,19,Female,Corporate,Central,2025-03-16,Uttar Pradesh
+CUST0024,Ira Gupta,38,Male,Consumer,North,2024-08-20,Uttarakhand
+CUST0025,Anika Das,50,Male,Consumer,North,2024-02-06,Delhi
+CUST0026,Priya Joshi,29,Male,Consumer,East,2024-12-17,West Bengal
+CUST0027,Riya Patel,39,Female,Consumer,West,2024-04-29,Maharashtra
+CUST0028,Aditya Verma,61,Male,Consumer,South,2025-04-18,Andhra Pradesh
+CUST0029,Krishna Das,42,Male,Corporate,North,2024-05-15,Delhi
+CUST0030,Aditya Singh,44,Male,Corporate,Central,2025-02-07,Madhya Pradesh
+CUST0031,Vihaan Kumar,59,Male,Consumer,East,2025-02-09,Bihar
+CUST0032,Ishaan Malhotra,45,Female,Small Business,South,2024-11-16,Tamil Nadu
+CUST0033,Diya Nair,33,Male,Corporate,East,2024-10-28,Odisha
+CUST0034,Diya Joshi,32,Female,Consumer,South,2024-12-04,Kerala
+CUST0035,Reyansh Rao,64,Male,Small Business,South,2025-02-15,Tamil Nadu
+CUST0036,Aditya Nair,61,Male,Small Business,North,2025-04-23,Punjab
+CUST0037,Anika Singh,20,Male,Consumer,East,2024-04-11,West Bengal
+CUST0038,Sai Malhotra,54,Male,Consumer,East,2024-08-05,Bihar
+CUST0039,Ira Rao,24,Female,Small Business,Central,2024-02-28,Chhattisgarh
+CUST0040,Anika Singh,38,Female,Corporate,Central,2024-10-05,Madhya Pradesh
+CUST0041,Ananya Verma,26,Male,Consumer,North,2024-04-25,Delhi
+CUST0042,Krishna Verma,56,Female,Corporate,North,2024-11-27,Haryana
+CUST0043,Ananya Kumar,35,Male,Corporate,West,2024-03-17,Maharashtra
+CUST0044,Ishaan Gupta,21,Female,Corporate,Central,2025-04-10,Chhattisgarh
+CUST0045,Reyansh Mehta,42,Male,Corporate,South,2024-05-16,Kerala
+CUST0046,Reyansh Kapoor,31,Female,Corporate,East,2025-02-27,Jharkhand
+CUST0047,Ira Malhotra,26,Male,Consumer,North,2024-03-13,Haryana
+CUST0048,Arjun Rao,43,Male,Consumer,East,2024-02-06,Odisha
+CUST0049,Arjun Singh,19,Male,Corporate,East,2024-01-31,Odisha
+CUST0050,Anika Pillai,37,Male,Small Business,West,2024-03-25,Rajasthan
+CUST0051,Ishaan Chauhan,45,Male,Consumer,Central,2025-02-09,Uttar Pradesh
+CUST0052,Riya Kumar,64,Male,Consumer,North,2024-06-06,Delhi
+CUST0053,Diya Singh,24,Female,Corporate,East,2024-10-31,Odisha
+CUST0054,Arjun Bose,61,Male,Consumer,North,2025-01-18,Delhi
+CUST0055,Kiara Gupta,25,Male,Corporate,South,2025-02-26,Andhra Pradesh
+CUST0056,Vivaan Reddy,64,Female,Small Business,West,2024-10-18,Rajasthan
+CUST0057,Arjun Nair,52,Female,Corporate,South,2025-04-16,Kerala
+CUST0058,Myra Gupta,31,Male,Consumer,North,2024-05-27,Punjab
+CUST0059,Ira Kumar,34,Male,Consumer,North,2024-08-12,Uttarakhand
+CUST0060,Priya Malhotra,53,Female,Consumer,Central,2024-03-04,Madhya Pradesh
+CUST0061,Saanvi Rao,57,Male,Consumer,East,2024-08-27,Odisha
+CUST0062,Anika Sharma,21,Female,Consumer,East,2024-12-18,Odisha
+CUST0063,Vihaan Pillai,19,Female,Consumer,South,2024-06-04,Andhra Pradesh
+CUST0064,Ishaan Mehta,23,Male,Consumer,West,2024-12-24,Rajasthan
+CUST0065,Vihaan Das,59,Male,Consumer,East,2024-07-25,West Bengal
+CUST0066,Myra Nair,21,Female,Consumer,Central,2025-04-27,Chhattisgarh
+CUST0067,Aadhya Sharma,46,Male,Consumer,South,2024-05-19,Karnataka
+CUST0068,Ishaan Bose,35,Male,Consumer,South,2024-09-13,Kerala
+CUST0069,Sai Bose,43,Female,Corporate,Central,2024-10-03,Uttar Pradesh
+CUST0070,Vihaan Das,61,Female,Corporate,West,2024-09-09,Maharashtra
+CUST0071,Saanvi Patel,51,Female,Consumer,Central,2024-08-12,Chhattisgarh
+CUST0072,Arjun Joshi,27,Female,Small Business,West,2024-02-11,Rajasthan
+CUST0073,Sai Pillai,53,Female,Consumer,Central,2024-11-02,Uttar Pradesh
+CUST0074,Saanvi Sharma,31,Female,Corporate,Central,2024-01-21,Uttar Pradesh
+CUST0075,Priya Mehta,48,Female,Consumer,North,2025-03-31,Delhi
+CUST0076,Kiara Sharma,32,Female,Small Business,South,2024-08-09,Andhra Pradesh
+CUST0077,Vihaan Joshi,25,Female,Corporate,Central,2025-01-11,Uttar Pradesh
+CUST0078,Rohan Singh,31,Male,Corporate,Central,2024-06-14,Chhattisgarh
+CUST0079,Vivaan Singh,40,Female,Corporate,East,2024-11-05,West Bengal
+CUST0080,Riya Gupta,57,Female,Consumer,South,2024-05-08,Tamil Nadu
+CUST0081,Aditya Kapoor,38,Female,Consumer,East,2024-01-14,Jharkhand
+CUST0082,Aditya Pillai,33,Female,Corporate,South,2024-02-16,Karnataka
+CUST0083,Arjun Iyer,62,Female,Consumer,East,2024-04-27,Bihar
+CUST0084,Kiara Pillai,35,Male,Corporate,Central,2025-05-07,Uttar Pradesh
+CUST0085,Sai Rao,64,Male,Consumer,Central,2024-12-11,Madhya Pradesh
+CUST0086,Saanvi Chauhan,41,Male,Consumer,North,2025-03-04,Punjab
+CUST0087,Reyansh Pillai,43,Male,Consumer,East,2025-03-16,Jharkhand
+CUST0088,Reyansh Das,42,Male,Consumer,West,2024-10-21,Rajasthan
+CUST0089,Ira Joshi,62,Female,Corporate,North,2024-10-27,Uttarakhand
+CUST0090,Aadhya Bose,58,Male,Consumer,East,2025-05-01,West Bengal
+CUST0091,Aadhya Reddy,46,Female,Consumer,East,2024-01-11,Odisha
+CUST0092,Krishna Singh,32,Male,Consumer,North,2025-01-26,Punjab
+CUST0093,Aditya Mehta,62,Female,Consumer,Central,2024-12-10,Madhya Pradesh
+CUST0094,Aarav Pillai,18,Male,Corporate,East,2025-02-24,Bihar
+CUST0095,Krishna Singh,42,Male,Consumer,Central,2024-05-17,Chhattisgarh
+CUST0096,Aarav Gupta,24,Male,Consumer,North,2024-10-22,Punjab
+CUST0097,Vivaan Singh,26,Female,Consumer,Central,2024-01-21,Madhya Pradesh
+CUST0098,Aditya Verma,41,Male,Corporate,South,2025-01-25,Tamil Nadu
+CUST0099,Ananya Gupta,18,Female,Consumer,West,2025-01-22,Gujarat
+CUST0100,Saanvi Singh,61,Male,Corporate,East,2024-03-30,Jharkhand
+CUST0101,Ishaan Kapoor,25,Male,Small Business,West,2024-08-28,Goa
+CUST0102,Reyansh Pillai,41,Female,Consumer,Central,2024-09-22,Chhattisgarh
+CUST0103,Arjun Kapoor,28,Male,Consumer,East,2024-11-29,Jharkhand
+CUST0104,Krishna Kapoor,34,Male,Consumer,Central,2024-08-14,Uttar Pradesh
+CUST0105,Myra Patel,25,Female,Consumer,South,2025-04-14,Tamil Nadu
+CUST0106,Vihaan Reddy,52,Female,Corporate,North,2024-05-22,Uttarakhand
+CUST0107,Myra Joshi,52,Female,Small Business,East,2024-04-02,West Bengal
+CUST0108,Myra Chauhan,50,Male,Consumer,South,2024-10-26,Andhra Pradesh
+CUST0109,Aadhya Verma,22,Male,Consumer,South,2024-08-11,Andhra Pradesh
+CUST0110,Vihaan Verma,59,Female,Consumer,East,2024-11-21,Bihar
+CUST0111,Ira Mehta,56,Female,Corporate,Central,2025-02-20,Madhya Pradesh
+CUST0112,Vihaan Singh,58,Female,Consumer,South,2024-09-08,Kerala
+CUST0113,Reyansh Patel,45,Male,Consumer,West,2025-05-11,Gujarat
+CUST0114,Anika Malhotra,24,Female,Small Business,South,2024-02-16,Andhra Pradesh
+CUST0115,Arjun Chauhan,26,Female,Corporate,Central,2024-08-28,Chhattisgarh
+CUST0116,Sai Rao,25,Male,Consumer,Central,2024-06-27,Madhya Pradesh
+CUST0117,Aadhya Singh,29,Male,Corporate,West,2024-07-28,Rajasthan
+CUST0118,Aditya Malhotra,51,Male,Corporate,South,2024-06-19,Karnataka
+CUST0119,Anika Reddy,50,Male,Consumer,Central,2024-06-13,Uttar Pradesh
+CUST0120,Vivaan Pillai,40,Male,Consumer,East,2024-12-09,Bihar
+CUST0121,Aarav Gupta,41,Male,Consumer,North,2024-02-23,Delhi
+CUST0122,Krishna Nair,54,Male,Consumer,North,2025-03-15,Punjab
+CUST0123,Myra Kapoor,52,Male,Corporate,North,2024-03-23,Uttarakhand
+CUST0124,Kiara Patel,61,Female,Small Business,South,2024-06-17,Kerala
+CUST0125,Ira Verma,57,Female,Consumer,West,2024-07-29,Gujarat
+CUST0126,Sai Kumar,39,Male,Consumer,Central,2024-12-21,Madhya Pradesh
+CUST0127,Aarav Kumar,44,Female,Consumer,East,2024-09-10,Jharkhand
+CUST0128,Ishaan Malhotra,52,Female,Consumer,East,2024-05-27,West Bengal
+CUST0129,Rohan Chauhan,18,Male,Corporate,South,2024-12-05,Tamil Nadu
+CUST0130,Anika Kapoor,52,Male,Consumer,North,2025-04-28,Punjab
+CUST0131,Arjun Patel,54,Male,Consumer,South,2024-07-24,Karnataka
+CUST0132,Rohan Patel,64,Male,Consumer,West,2025-02-20,Rajasthan
+CUST0133,Vivaan Pillai,31,Female,Corporate,West,2025-01-24,Gujarat
+CUST0134,Vivaan Mehta,20,Female,Consumer,Central,2024-10-08,Madhya Pradesh
+CUST0135,Vivaan Verma,18,Male,Corporate,Central,2024-01-19,Uttar Pradesh
+CUST0136,Riya Kapoor,22,Female,Consumer,West,2024-08-20,Gujarat
+CUST0137,Saanvi Bose,43,Female,Corporate,West,2024-02-15,Maharashtra
+CUST0138,Sai Verma,31,Male,Corporate,West,2024-06-10,Gujarat
+CUST0139,Saanvi Gupta,56,Female,Consumer,South,2024-05-09,Tamil Nadu
+CUST0140,Sai Gupta,44,Female,Consumer,West,2024-06-14,Gujarat
+CUST0141,Priya Gupta,26,Female,Small Business,East,2024-02-29,Bihar
+CUST0142,Krishna Kumar,32,Male,Small Business,North,2025-05-11,Haryana
+CUST0143,Vihaan Singh,32,Female,Consumer,West,2025-01-30,Maharashtra
+CUST0144,Riya Verma,43,Male,Consumer,North,2024-07-25,Delhi
+CUST0145,Priya Gupta,59,Female,Small Business,South,2025-03-18,Tamil Nadu
+CUST0146,Myra Bose,30,Female,Consumer,North,2024-09-20,Haryana
+CUST0147,Ananya Rao,49,Female,Consumer,South,2025-02-26,Kerala
+CUST0148,Reyansh Mehta,56,Female,Small Business,East,2024-01-01,Odisha
+CUST0149,Krishna Rao,49,Female,Consumer,South,2024-12-02,Karnataka
+CUST0150,Ira Iyer,21,Female,Consumer,South,2025-03-21,Karnataka
+CUST0151,Rohan Malhotra,47,Male,Consumer,Central,2024-10-04,Madhya Pradesh
+CUST0152,Ananya Gupta,54,Male,Consumer,West,2024-08-24,Maharashtra
+CUST0153,Aarav Malhotra,40,Male,Consumer,West,2024-07-30,Rajasthan
+CUST0154,Priya Reddy,56,Female,Corporate,East,2024-01-28,Odisha
+CUST0155,Aditya Pillai,62,Male,Consumer,East,2024-04-06,Bihar
+CUST0156,Reyansh Bose,32,Male,Consumer,West,2024-09-22,Maharashtra
+CUST0157,Ishaan Iyer,60,Male,Consumer,Central,2024-07-04,Madhya Pradesh
+CUST0158,Diya Gupta,46,Female,Consumer,West,2024-11-14,Rajasthan
+CUST0159,Krishna Joshi,53,Female,Small Business,Central,2025-01-22,Madhya Pradesh
+CUST0160,Rohan Nair,30,Female,Consumer,East,2024-09-12,Odisha
+CUST0161,Aadhya Pillai,49,Male,Consumer,North,2024-11-16,Uttarakhand
+CUST0162,Rohan Bose,24,Female,Small Business,East,2024-08-14,West Bengal
+CUST0163,Aarav Pillai,39,Female,Consumer,East,2025-01-24,West Bengal
+CUST0164,Rohan Reddy,45,Male,Consumer,South,2024-01-27,Andhra Pradesh
+CUST0165,Arjun Rao,19,Female,Consumer,South,2024-04-14,Andhra Pradesh
+CUST0166,Vihaan Reddy,59,Male,Consumer,South,2024-05-16,Kerala
+CUST0167,Anika Iyer,62,Male,Consumer,South,2024-10-08,Karnataka
+CUST0168,Ishaan Das,23,Female,Consumer,Central,2024-03-08,Chhattisgarh
+CUST0169,Priya Patel,45,Male,Corporate,West,2025-04-19,Gujarat
+CUST0170,Ananya Patel,45,Male,Consumer,North,2024-05-27,Punjab
+CUST0171,Ishaan Bose,61,Male,Consumer,East,2024-08-12,Bihar
+CUST0172,Kiara Rao,61,Male,Corporate,Central,2025-03-26,Chhattisgarh
+CUST0173,Vivaan Gupta,37,Male,Consumer,North,2024-12-23,Punjab
+CUST0174,Myra Rao,47,Female,Corporate,Central,2024-09-05,Madhya Pradesh
+CUST0175,Vivaan Sharma,28,Female,Consumer,Central,2024-03-03,Chhattisgarh
+CUST0176,Ananya Iyer,45,Female,Consumer,East,2024-01-15,Jharkhand
+CUST0177,Ishaan Nair,42,Female,Corporate,West,2025-05-13,Goa
+CUST0178,Aadhya Pillai,56,Female,Consumer,South,2024-11-18,Karnataka
+CUST0179,Myra Pillai,50,Female,Consumer,West,2024-11-07,Goa
+CUST0180,Aarav Reddy,18,Male,Consumer,East,2025-02-13,Jharkhand
+CUST0181,Aditya Iyer,44,Male,Consumer,East,2024-05-02,West Bengal
+CUST0182,Anika Verma,30,Male,Corporate,East,2024-12-29,West Bengal
+CUST0183,Diya Pillai,58,Male,Consumer,North,2024-03-22,Delhi
+CUST0184,Arjun Chauhan,20,Male,Consumer,West,2024-06-08,Gujarat
+CUST0185,Arjun Verma,56,Male,Consumer,West,2024-10-09,Maharashtra
+CUST0186,Rohan Joshi,23,Female,Corporate,Central,2024-01-08,Madhya Pradesh
+CUST0187,Vivaan Joshi,25,Female,Consumer,Central,2024-10-09,Chhattisgarh
+CUST0188,Reyansh Singh,44,Female,Small Business,Central,2024-07-27,Uttar Pradesh
+CUST0189,Vihaan Joshi,26,Male,Consumer,East,2024-02-17,Bihar
+CUST0190,Anika Chauhan,54,Male,Corporate,West,2024-04-25,Goa
+CUST0191,Priya Iyer,50,Female,Small Business,East,2025-03-06,Bihar
+CUST0192,Krishna Nair,59,Female,Corporate,North,2025-04-12,Uttarakhand
+CUST0193,Sai Chauhan,61,Male,Small Business,Central,2024-02-28,Uttar Pradesh
+CUST0194,Aarav Nair,41,Female,Consumer,East,2024-08-24,Jharkhand
+CUST0195,Ananya Chauhan,32,Male,Consumer,East,2025-04-29,West Bengal
+CUST0196,Krishna Rao,49,Male,Consumer,North,2024-03-01,Punjab
+CUST0197,Sai Reddy,49,Male,Consumer,South,2024-11-27,Tamil Nadu
+CUST0198,Ira Verma,41,Male,Consumer,West,2025-03-02,Goa
+CUST0199,Kiara Singh,58,Female,Consumer,South,2024-03-19,Andhra Pradesh
+CUST0200,Reyansh Malhotra,29,Female,Consumer,Central,2024-09-12,Madhya Pradesh
+CUST0201,Diya Das,56,Male,Consumer,East,2025-04-22,Jharkhand
+CUST0202,Krishna Singh,19,Female,Small Business,North,2025-01-01,Delhi
+CUST0203,Aarav Patel,20,Female,Consumer,North,2024-05-29,Uttarakhand
+CUST0204,Ira Mehta,54,Female,Corporate,West,2024-09-17,Goa
+CUST0205,Ishaan Gupta,34,Male,Corporate,South,2024-12-27,Andhra Pradesh
+CUST0206,Ishaan Joshi,19,Male,Small Business,West,2024-05-19,Maharashtra
+CUST0207,Saanvi Kumar,19,Male,Corporate,East,2024-07-31,Bihar
+CUST0208,Anika Mehta,45,Male,Corporate,West,2025-03-03,Goa
+CUST0209,Aarav Reddy,40,Male,Small Business,North,2024-09-04,Delhi
+CUST0210,Ishaan Nair,54,Female,Small Business,North,2024-08-29,Delhi
+CUST0211,Riya Rao,49,Male,Consumer,Central,2024-05-04,Chhattisgarh
+CUST0212,Vivaan Reddy,50,Male,Consumer,Central,2024-08-21,Madhya Pradesh
+CUST0213,Priya Chauhan,18,Male,Consumer,East,2024-10-09,Jharkhand
+CUST0214,Diya Mehta,36,Male,Consumer,South,2024-03-15,Karnataka
+CUST0215,Myra Bose,19,Male,Corporate,West,2024-07-15,Maharashtra
+CUST0216,Vihaan Kumar,61,Male,Corporate,East,2024-04-07,West Bengal
+CUST0217,Riya Patel,43,Male,Corporate,Central,2025-04-16,Madhya Pradesh
+CUST0218,Ishaan Verma,49,Male,Consumer,West,2024-11-02,Goa
+CUST0219,Myra Sharma,23,Male,Small Business,Central,2024-09-17,Madhya Pradesh
+CUST0220,Saanvi Pillai,49,Female,Corporate,West,2025-01-17,Rajasthan
+CUST0221,Reyansh Joshi,21,Male,Corporate,South,2025-03-26,Tamil Nadu
+CUST0222,Myra Gupta,28,Male,Small Business,East,2024-03-10,West Bengal
+CUST0223,Ananya Mehta,34,Male,Corporate,West,2025-03-18,Rajasthan
+CUST0224,Vihaan Das,55,Female,Consumer,North,2024-02-05,Punjab
+CUST0225,Saanvi Das,41,Male,Corporate,North,2024-05-21,Uttarakhand
+CUST0226,Myra Mehta,22,Female,Consumer,West,2025-01-30,Rajasthan
+CUST0227,Ira Das,51,Female,Consumer,West,2025-02-08,Goa
+CUST0228,Anika Iyer,23,Male,Corporate,West,2025-03-13,Maharashtra
+CUST0229,Reyansh Chauhan,39,Female,Consumer,North,2024-07-31,Delhi
+CUST0230,Ira Nair,28,Female,Corporate,North,2024-06-23,Delhi
+CUST0231,Priya Das,33,Male,Consumer,West,2025-04-23,Rajasthan
+CUST0232,Ira Pillai,50,Male,Small Business,Central,2025-02-07,Madhya Pradesh
+CUST0233,Aarav Das,26,Female,Consumer,Central,2024-09-16,Uttar Pradesh
+CUST0234,Rohan Patel,23,Male,Small Business,South,2024-05-16,Tamil Nadu
+CUST0235,Myra Mehta,33,Female,Corporate,East,2025-02-24,Odisha
+CUST0236,Aadhya Malhotra,46,Male,Consumer,Central,2024-01-02,Uttar Pradesh
+CUST0237,Aadhya Patel,20,Female,Consumer,North,2024-05-24,Uttarakhand
+CUST0238,Saanvi Kapoor,37,Male,Small Business,Central,2025-01-06,Madhya Pradesh
+CUST0239,Sai Gupta,53,Female,Consumer,South,2024-06-01,Karnataka
+CUST0240,Rohan Bose,36,Female,Consumer,South,2025-03-04,Kerala
+CUST0241,Priya Mehta,43,Male,Consumer,East,2024-10-27,Bihar
+CUST0242,Aditya Singh,20,Male,Consumer,Central,2024-10-23,Madhya Pradesh
+CUST0243,Rohan Singh,36,Male,Corporate,North,2024-12-03,Delhi
+CUST0244,Reyansh Iyer,37,Male,Corporate,North,2024-09-07,Haryana
+CUST0245,Aarav Verma,49,Male,Consumer,West,2025-03-19,Goa
+CUST0246,Krishna Kapoor,24,Female,Consumer,North,2024-03-17,Punjab
+CUST0247,Priya Gupta,58,Male,Corporate,East,2024-08-16,Bihar
+CUST0248,Aadhya Chauhan,50,Female,Consumer,East,2024-10-02,West Bengal
+CUST0249,Riya Patel,57,Female,Consumer,North,2024-09-04,Haryana
+CUST0250,Ira Kapoor,56,Female,Small Business,North,2024-06-25,Delhi
+CUST0251,Ira Singh,35,Female,Corporate,West,2024-06-19,Rajasthan
+CUST0252,Arjun Sharma,57,Female,Corporate,North,2024-10-09,Delhi
+CUST0253,Vihaan Chauhan,18,Male,Corporate,West,2025-01-25,Rajasthan
+CUST0254,Krishna Nair,28,Male,Consumer,West,2024-10-05,Maharashtra
+CUST0255,Saanvi Malhotra,45,Male,Corporate,North,2024-07-12,Haryana
+CUST0256,Vivaan Pillai,42,Male,Consumer,South,2024-08-21,Tamil Nadu
+CUST0257,Krishna Reddy,40,Male,Consumer,South,2025-04-22,Andhra Pradesh
+CUST0258,Aadhya Iyer,48,Male,Consumer,West,2024-06-13,Maharashtra
+CUST0259,Aadhya Bose,47,Female,Consumer,North,2025-03-21,Haryana
+CUST0260,Anika Mehta,59,Female,Corporate,South,2024-04-06,Karnataka
+CUST0261,Aadhya Bose,52,Male,Consumer,North,2024-12-23,Punjab
+CUST0262,Myra Pillai,24,Male,Consumer,North,2024-05-02,Haryana
+CUST0263,Aadhya Nair,33,Male,Consumer,North,2024-10-19,Uttarakhand
+CUST0264,Kiara Malhotra,43,Male,Consumer,Central,2024-07-15,Chhattisgarh
+CUST0265,Ishaan Singh,19,Male,Corporate,North,2024-04-29,Uttarakhand
+CUST0266,Ishaan Bose,18,Female,Consumer,Central,2025-03-14,Chhattisgarh
+CUST0267,Kiara Singh,29,Male,Corporate,West,2025-02-01,Gujarat
+CUST0268,Ishaan Malhotra,22,Female,Consumer,South,2024-07-29,Kerala
+CUST0269,Aditya Das,54,Female,Consumer,South,2024-01-23,Kerala
+CUST0270,Krishna Rao,49,Male,Corporate,South,2024-06-11,Kerala
+CUST0271,Ananya Mehta,26,Female,Consumer,South,2025-01-16,Karnataka
+CUST0272,Anika Gupta,58,Female,Corporate,South,2024-08-30,Karnataka
+CUST0273,Arjun Iyer,52,Male,Consumer,South,2024-12-27,Tamil Nadu
+CUST0274,Krishna Kumar,36,Male,Consumer,South,2025-04-12,Tamil Nadu
+CUST0275,Arjun Patel,33,Female,Small Business,West,2025-02-19,Maharashtra
+CUST0276,Aditya Chauhan,20,Female,Consumer,North,2024-07-14,Punjab
+CUST0277,Myra Mehta,37,Female,Consumer,East,2024-07-16,Bihar
+CUST0278,Anika Malhotra,41,Female,Corporate,Central,2024-12-05,Chhattisgarh
+CUST0279,Myra Verma,50,Female,Consumer,East,2025-02-09,Jharkhand
+CUST0280,Reyansh Chauhan,41,Female,Corporate,East,2025-02-24,Jharkhand
+CUST0281,Ira Sharma,28,Female,Consumer,North,2024-11-29,Uttarakhand
+CUST0282,Riya Kumar,25,Female,Small Business,North,2024-03-18,Uttarakhand
+CUST0283,Kiara Sharma,53,Female,Corporate,North,2024-09-10,Delhi
+CUST0284,Diya Das,55,Male,Corporate,South,2025-05-08,Tamil Nadu
+CUST0285,Ira Chauhan,57,Female,Small Business,West,2024-01-19,Maharashtra
+CUST0286,Anika Pillai,37,Male,Consumer,South,2024-03-05,Kerala
+CUST0287,Priya Singh,52,Male,Small Business,West,2024-09-14,Goa
+CUST0288,Kiara Singh,42,Female,Consumer,West,2025-05-09,Maharashtra
+CUST0289,Ishaan Chauhan,52,Male,Consumer,East,2024-10-29,Bihar
+CUST0290,Kiara Sharma,42,Male,Consumer,East,2024-06-18,Jharkhand
+CUST0291,Ira Mehta,46,Female,Consumer,West,2025-03-21,Rajasthan
+CUST0292,Ira Nair,35,Female,Consumer,West,2024-02-21,Maharashtra
+CUST0293,Aadhya Iyer,63,Male,Corporate,South,2025-03-23,Tamil Nadu
+CUST0294,Priya Pillai,35,Female,Corporate,South,2025-03-08,Andhra Pradesh
+CUST0295,Aarav Kumar,19,Female,Small Business,East,2024-08-13,West Bengal
+CUST0296,Riya Sharma,52,Male,Consumer,North,2024-02-21,Punjab
+CUST0297,Aditya Chauhan,33,Male,Corporate,West,2024-09-26,Gujarat
+CUST0298,Arjun Malhotra,58,Female,Consumer,South,2025-04-11,Kerala
+CUST0299,Sai Verma,53,Male,Consumer,East,2024-08-21,Odisha
+CUST0300,Ishaan Kumar,50,Male,Consumer,South,2024-01-08,Tamil Nadu
+CUST0301,Ananya Patel,21,Female,Consumer,West,2025-01-04,Rajasthan
+CUST0302,Aadhya Mehta,50,Male,Corporate,West,2024-03-14,Rajasthan
+CUST0303,Ananya Kumar,31,Male,Consumer,Central,2024-07-28,Chhattisgarh
+CUST0304,Ishaan Chauhan,38,Male,Consumer,North,2025-03-21,Punjab
+CUST0305,Ishaan Gupta,37,Female,Consumer,Central,2024-12-01,Madhya Pradesh
+CUST0306,Kiara Sharma,25,Male,Consumer,East,2025-05-11,Jharkhand
+CUST0307,Anika Verma,24,Female,Consumer,South,2024-03-20,Andhra Pradesh
+CUST0308,Diya Singh,20,Male,Small Business,East,2024-02-08,Odisha
+CUST0309,Aditya Verma,34,Female,Consumer,West,2024-08-28,Gujarat
+CUST0310,Aarav Singh,50,Male,Consumer,Central,2025-02-04,Chhattisgarh
+CUST0311,Reyansh Sharma,29,Female,Consumer,Central,2025-05-11,Uttar Pradesh
+CUST0312,Priya Iyer,39,Male,Corporate,Central,2024-05-15,Uttar Pradesh
+CUST0313,Krishna Iyer,39,Female,Small Business,East,2024-06-22,Odisha
+CUST0314,Kiara Reddy,63,Female,Corporate,West,2024-11-15,Rajasthan
+CUST0315,Riya Patel,47,Male,Corporate,South,2024-12-20,Karnataka
+CUST0316,Aadhya Rao,55,Female,Consumer,South,2024-07-22,Andhra Pradesh
+CUST0317,Diya Nair,55,Male,Consumer,East,2024-11-28,West Bengal
+CUST0318,Priya Reddy,62,Male,Small Business,Central,2024-02-11,Chhattisgarh
+CUST0319,Sai Das,25,Male,Corporate,North,2025-03-12,Punjab
+CUST0320,Vihaan Sharma,44,Male,Corporate,East,2024-06-17,Jharkhand
+CUST0321,Rohan Kumar,44,Male,Corporate,East,2025-03-12,West Bengal
+CUST0322,Ira Patel,51,Male,Corporate,West,2024-12-11,Rajasthan
+CUST0323,Aditya Singh,38,Female,Corporate,South,2025-03-15,Andhra Pradesh
+CUST0324,Vihaan Das,47,Male,Small Business,East,2024-09-30,Jharkhand
+CUST0325,Priya Reddy,50,Male,Small Business,East,2024-07-13,Jharkhand
+CUST0326,Riya Verma,45,Male,Corporate,Central,2025-05-03,Chhattisgarh
+CUST0327,Diya Pillai,64,Male,Corporate,Central,2024-06-11,Madhya Pradesh
+CUST0328,Myra Joshi,50,Male,Consumer,North,2024-11-16,Uttarakhand
+CUST0329,Aditya Bose,22,Female,Corporate,West,2025-01-02,Maharashtra
+CUST0330,Ananya Sharma,36,Male,Consumer,North,2025-03-30,Delhi
+CUST0331,Myra Kapoor,21,Male,Consumer,Central,2025-01-23,Madhya Pradesh
+CUST0332,Vihaan Chauhan,52,Male,Small Business,South,2024-09-06,Andhra Pradesh
+CUST0333,Diya Malhotra,34,Male,Consumer,Central,2025-03-22,Uttar Pradesh
+CUST0334,Arjun Chauhan,61,Female,Consumer,West,2024-10-04,Rajasthan
+CUST0335,Sai Bose,45,Male,Consumer,Central,2024-01-19,Madhya Pradesh
+CUST0336,Ishaan Pillai,47,Female,Consumer,West,2024-11-12,Goa
+CUST0337,Kiara Malhotra,46,Female,Corporate,West,2024-02-05,Maharashtra
+CUST0338,Myra Rao,63,Male,Consumer,West,2024-04-30,Gujarat
+CUST0339,Ananya Singh,23,Female,Consumer,West,2024-11-19,Goa
+CUST0340,Aditya Rao,52,Male,Consumer,West,2024-12-16,Goa
+CUST0341,Aadhya Singh,58,Female,Corporate,South,2025-04-16,Karnataka
+CUST0342,Aadhya Kumar,54,Male,Corporate,North,2024-05-27,Uttarakhand
+CUST0343,Ananya Sharma,41,Female,Consumer,East,2024-04-26,Bihar
+CUST0344,Kiara Mehta,46,Male,Consumer,North,2025-01-17,Delhi
+CUST0345,Sai Kapoor,63,Male,Consumer,West,2024-02-16,Gujarat
+CUST0346,Reyansh Joshi,48,Male,Corporate,South,2024-08-10,Kerala
+CUST0347,Ishaan Mehta,52,Female,Corporate,Central,2025-05-15,Madhya Pradesh
+CUST0348,Ishaan Rao,50,Female,Consumer,South,2024-02-20,Karnataka
+CUST0349,Anika Sharma,38,Female,Consumer,West,2025-01-24,Maharashtra
+CUST0350,Saanvi Patel,49,Male,Consumer,South,2024-11-20,Tamil Nadu
+CUST0351,Aditya Singh,40,Female,Small Business,South,2024-12-26,Kerala
+CUST0352,Myra Kapoor,50,Male,Consumer,West,2025-03-22,Rajasthan
+CUST0353,Anika Singh,20,Male,Consumer,South,2024-02-21,Tamil Nadu
+CUST0354,Kiara Kapoor,35,Male,Consumer,East,2024-08-15,Odisha
+CUST0355,Aadhya Sharma,42,Female,Consumer,East,2024-03-26,West Bengal
+CUST0356,Aditya Das,59,Male,Corporate,South,2024-12-21,Tamil Nadu
+CUST0357,Krishna Kumar,48,Female,Consumer,Central,2024-06-02,Chhattisgarh
+CUST0358,Krishna Das,20,Female,Corporate,West,2025-04-07,Gujarat
+CUST0359,Riya Joshi,57,Male,Corporate,East,2024-01-15,Odisha
+CUST0360,Kiara Pillai,63,Male,Consumer,Central,2024-01-24,Uttar Pradesh
+CUST0361,Saanvi Joshi,41,Male,Consumer,South,2024-06-15,Tamil Nadu
+CUST0362,Myra Pillai,49,Male,Small Business,Central,2025-02-11,Uttar Pradesh
+CUST0363,Ananya Joshi,64,Male,Consumer,North,2024-01-29,Punjab
+CUST0364,Aadhya Rao,39,Male,Consumer,East,2024-05-30,Odisha
+CUST0365,Rohan Rao,40,Female,Small Business,South,2024-07-02,Andhra Pradesh
+CUST0366,Krishna Reddy,19,Male,Consumer,West,2024-07-10,Goa
+CUST0367,Reyansh Mehta,44,Female,Consumer,South,2024-08-08,Andhra Pradesh
+CUST0368,Vihaan Pillai,59,Female,Consumer,West,2024-03-15,Rajasthan
+CUST0369,Sai Patel,19,Female,Small Business,South,2024-05-05,Kerala
+CUST0370,Reyansh Kapoor,43,Female,Consumer,Central,2024-09-28,Madhya Pradesh
+CUST0371,Ishaan Bose,34,Female,Consumer,Central,2024-07-29,Chhattisgarh
+CUST0372,Priya Das,57,Male,Consumer,Central,2024-10-16,Madhya Pradesh
+CUST0373,Vihaan Patel,50,Male,Consumer,North,2024-12-15,Uttarakhand
+CUST0374,Rohan Singh,26,Female,Consumer,West,2025-02-09,Goa
+CUST0375,Diya Nair,60,Female,Consumer,Central,2024-04-02,Uttar Pradesh
+CUST0376,Rohan Sharma,56,Male,Consumer,North,2024-03-28,Delhi
+CUST0377,Anika Iyer,46,Male,Consumer,West,2024-03-30,Rajasthan
+CUST0378,Ishaan Verma,59,Male,Consumer,South,2024-02-10,Karnataka
+CUST0379,Vivaan Pillai,43,Female,Consumer,North,2024-11-08,Delhi
+CUST0380,Rohan Iyer,52,Male,Consumer,East,2025-03-21,West Bengal
+CUST0381,Kiara Reddy,42,Male,Consumer,North,2024-07-14,Delhi
+CUST0382,Aarav Das,41,Male,Corporate,North,2024-11-13,Uttarakhand
+CUST0383,Kiara Kapoor,30,Male,Consumer,West,2024-12-15,Goa
+CUST0384,Aadhya Mehta,24,Female,Consumer,South,2024-05-03,Karnataka
+CUST0385,Sai Verma,53,Male,Consumer,East,2024-09-11,West Bengal
+CUST0386,Ishaan Kapoor,62,Female,Small Business,Central,2025-04-12,Chhattisgarh
+CUST0387,Vihaan Gupta,37,Male,Corporate,Central,2024-10-25,Chhattisgarh
+CUST0388,Ira Kapoor,18,Female,Consumer,North,2024-03-14,Punjab
+CUST0389,Aditya Verma,25,Male,Consumer,West,2024-04-28,Maharashtra
+CUST0390,Arjun Iyer,63,Male,Small Business,West,2024-08-24,Goa
+CUST0391,Riya Das,33,Female,Consumer,Central,2024-11-22,Chhattisgarh
+CUST0392,Aditya Singh,31,Female,Consumer,East,2024-05-10,West Bengal
+CUST0393,Vihaan Pillai,29,Female,Consumer,South,2024-08-23,Andhra Pradesh
+CUST0394,Myra Singh,40,Female,Consumer,East,2024-05-10,Odisha
+CUST0395,Saanvi Kumar,32,Female,Small Business,South,2024-12-07,Kerala
+CUST0396,Aadhya Malhotra,45,Male,Corporate,Central,2024-01-05,Uttar Pradesh
+CUST0397,Rohan Chauhan,51,Female,Consumer,South,2025-04-05,Andhra Pradesh
+CUST0398,Rohan Verma,19,Male,Consumer,West,2025-02-15,Gujarat
+CUST0399,Priya Reddy,49,Female,Small Business,North,2024-08-26,Punjab
+CUST0400,Reyansh Patel,40,Female,Small Business,North,2025-04-06,Uttarakhand

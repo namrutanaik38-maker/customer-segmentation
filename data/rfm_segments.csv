@@ -1,0 +1,378 @@
+CustomerID,Recency,Frequency,Monetary,R_Score,F_Score,M_Score,RFM_Score,Segment,CustomerName,Age,Gender,Region,CustomerType
+CUST0001,33,7,367032.37,4,3,4,11,Loyal Customers,Vihaan Sharma,56,Female,East,Corporate
+CUST0002,179,3,107495.56999999999,2,2,2,6,Lost,Ishaan Singh,46,Male,Central,Consumer
+CUST0003,88,24,620487.28,3,5,5,13,Loyal Customers,Krishna Iyer,32,Male,South,Consumer
+CUST0004,143,3,15969.210000000001,2,2,1,5,Lost,Vihaan Pillai,60,Female,North,Corporate
+CUST0005,516,1,129864.9,1,1,2,4,Lost,Aditya Chauhan,25,Female,West,Consumer
+CUST0006,702,1,14810.16,1,1,1,3,Lost,Vivaan Sharma,38,Female,West,Small Business
+CUST0007,37,7,245358.76,4,3,3,10,Loyal Customers,Aditya Patel,56,Male,East,Corporate
+CUST0008,233,2,67091.24,2,1,2,5,Lost,Krishna Bose,36,Male,West,Consumer
+CUST0009,114,5,76664.48999999999,2,2,2,6,Lost,Priya Sharma,40,Male,Central,Corporate
+CUST0010,56,6,200622.01,3,3,3,9,Loyal Customers,Anika Patel,28,Male,Central,Consumer
+CUST0011,71,6,111165.94,3,3,2,8,Loyal Customers,Anika Chauhan,28,Male,East,Corporate
+CUST0012,223,9,389360.12,2,4,4,10,At Risk,Krishna Malhotra,41,Female,Central,Corporate
+CUST0013,145,14,384131.3,2,5,4,11,At Risk,Riya Rao,53,Male,South,Consumer
+CUST0014,387,3,22175.98,1,2,1,4,Lost,Aarav Nair,57,Female,East,Consumer
+CUST0015,262,7,296178.81,1,3,4,8,At Risk,Myra Mehta,41,Male,South,Small Business
+CUST0016,87,2,15793.82,3,1,1,5,Needs Attention,Ishaan Iyer,20,Female,North,Consumer
+CUST0017,4,31,478766.0,5,5,5,15,Champions,Reyansh Mehta,39,Male,South,Consumer
+CUST0018,9,2,223895.79,5,1,3,9,New Customers,Vihaan Gupta,19,Male,North,Consumer
+CUST0019,277,1,5856.97,1,1,1,3,Lost,Ira Reddy,41,Female,North,Consumer
+CUST0021,198,10,398160.91,2,4,4,10,At Risk,Priya Rao,47,Male,East,Consumer
+CUST0022,669,1,90479.27,1,1,2,4,Lost,Vivaan Malhotra,55,Female,Central,Consumer
+CUST0023,87,3,9157.2,3,2,1,6,Needs Attention,Anika Reddy,19,Female,Central,Corporate
+CUST0024,551,1,1212.48,1,1,1,3,Lost,Ira Gupta,38,Male,North,Consumer
+CUST0026,154,6,147214.2,2,3,3,8,At Risk,Priya Joshi,29,Male,East,Consumer
+CUST0027,196,10,308093.34,2,4,4,10,At Risk,Riya Patel,39,Female,West,Consumer
+CUST0028,23,8,434162.7,5,4,5,14,Champions,Aditya Verma,61,Male,South,Consumer
+CUST0029,202,4,166896.47999999998,2,2,3,7,Needs Attention,Krishna Das,42,Male,North,Corporate
+CUST0030,26,11,223330.37999999998,4,4,3,11,Loyal Customers,Aditya Singh,44,Male,Central,Corporate
+CUST0031,164,2,6060.43,2,1,1,4,Lost,Vihaan Kumar,59,Male,East,Consumer
+CUST0033,19,28,1059493.48,5,5,5,15,Champions,Diya Nair,33,Male,East,Corporate
+CUST0034,297,2,5681.65,1,1,1,3,Lost,Diya Joshi,32,Female,South,Consumer
+CUST0035,307,4,213107.86,1,2,3,6,Needs Attention,Reyansh Rao,64,Male,South,Small Business
+CUST0036,35,2,115208.35,4,1,2,7,New Customers,Aditya Nair,61,Male,North,Small Business
+CUST0037,14,8,304628.37,5,4,4,13,Champions,Anika Singh,20,Male,East,Consumer
+CUST0038,16,7,91892.20999999999,5,3,2,10,Loyal Customers,Sai Malhotra,54,Male,East,Consumer
+CUST0039,132,1,123061.36,2,1,2,5,Lost,Ira Rao,24,Female,Central,Small Business
+CUST0040,316,1,13640.4,1,1,1,3,Lost,Anika Singh,38,Female,Central,Corporate
+CUST0041,443,2,39459.15,1,1,1,3,Lost,Ananya Verma,26,Male,North,Consumer
+CUST0042,17,25,978016.74,5,5,5,15,Champions,Krishna Verma,56,Female,North,Corporate
+CUST0043,58,10,421733.68,3,4,4,11,Loyal Customers,Ananya Kumar,35,Male,West,Corporate
+CUST0044,451,3,197186.38,1,2,3,6,Needs Attention,Ishaan Gupta,21,Female,Central,Corporate
+CUST0045,63,7,159940.47999999998,3,3,3,9,Loyal Customers,Reyansh Mehta,42,Male,South,Corporate
+CUST0046,2,13,1022546.2400000001,5,5,5,15,Champions,Reyansh Kapoor,31,Female,East,Corporate
+CUST0048,380,3,6746.82,1,2,1,4,Lost,Arjun Rao,43,Male,East,Consumer
+CUST0049,4,24,883784.0,5,5,5,15,Champions,Arjun Singh,19,Male,East,Corporate
+CUST0050,118,2,68623.82,2,1,2,5,Lost,Anika Pillai,37,Male,West,Small Business
+CUST0051,110,11,367949.96,3,4,4,11,Loyal Customers,Ishaan Chauhan,45,Male,Central,Consumer
+CUST0052,26,20,829483.99,4,5,5,14,Champions,Riya Kumar,64,Male,North,Consumer
+CUST0053,41,4,27918.780000000002,4,2,1,7,New Customers,Diya Singh,24,Female,East,Corporate
+CUST0055,206,3,53760.86,2,2,2,6,Lost,Kiara Gupta,25,Male,South,Corporate
+CUST0056,20,21,813610.8099999999,5,5,5,15,Champions,Vivaan Reddy,64,Female,West,Small Business
+CUST0057,57,25,773594.02,3,5,5,13,Loyal Customers,Arjun Nair,52,Female,South,Corporate
+CUST0058,68,11,242510.68,3,4,3,10,Loyal Customers,Myra Gupta,31,Male,North,Consumer
+CUST0059,652,1,83069.06,1,1,2,4,Lost,Ira Kumar,34,Male,North,Consumer
+CUST0060,38,7,268668.07,4,3,4,11,Loyal Customers,Priya Malhotra,53,Female,Central,Consumer
+CUST0061,25,21,749767.91,4,5,5,14,Champions,Saanvi Rao,57,Male,East,Consumer
+CUST0062,98,4,101976.38,3,2,2,7,Needs Attention,Anika Sharma,21,Female,East,Consumer
+CUST0063,40,24,986077.93,4,5,5,14,Champions,Vihaan Pillai,19,Female,South,Consumer
+CUST0064,52,18,720425.36,4,5,5,14,Champions,Ishaan Mehta,23,Male,West,Consumer
+CUST0065,46,10,186263.77000000002,4,4,3,11,Loyal Customers,Vihaan Das,59,Male,East,Consumer
+CUST0066,55,6,374415.61,4,3,4,11,Loyal Customers,Myra Nair,21,Female,Central,Consumer
+CUST0067,20,6,219241.79,5,3,3,11,Loyal Customers,Aadhya Sharma,46,Male,South,Consumer
+CUST0068,166,4,161141.38999999998,2,2,3,7,Needs Attention,Ishaan Bose,35,Male,South,Consumer
+CUST0069,87,6,232210.62,3,3,3,9,Loyal Customers,Sai Bose,43,Female,Central,Corporate
+CUST0070,184,3,36941.340000000004,2,2,1,5,Lost,Vihaan Das,61,Female,West,Corporate
+CUST0071,1,14,540772.53,5,5,5,15,Champions,Saanvi Patel,51,Female,Central,Consumer
+CUST0072,42,30,1008288.92,4,5,5,14,Champions,Arjun Joshi,27,Female,West,Small Business
+CUST0073,14,12,352506.36,5,4,4,13,Champions,Sai Pillai,53,Female,Central,Consumer
+CUST0074,147,4,46294.75,2,2,1,5,Lost,Saanvi Sharma,31,Female,Central,Corporate
+CUST0075,170,4,37178.090000000004,2,2,1,5,Lost,Priya Mehta,48,Female,North,Consumer
+CUST0076,589,2,60915.770000000004,1,1,2,4,Lost,Kiara Sharma,32,Female,South,Small Business
+CUST0077,29,7,134190.21,4,3,2,9,Loyal Customers,Vihaan Joshi,25,Female,Central,Corporate
+CUST0078,139,13,359826.53,2,5,4,11,At Risk,Rohan Singh,31,Male,Central,Corporate
+CUST0079,66,12,364213.54000000004,3,4,4,11,Loyal Customers,Vivaan Singh,40,Female,East,Corporate
+CUST0080,133,1,86503.32,2,1,2,5,Lost,Riya Gupta,57,Female,South,Consumer
+CUST0081,39,23,793811.12,4,5,5,14,Champions,Aditya Kapoor,38,Female,East,Consumer
+CUST0082,103,9,161843.83000000002,3,4,3,10,Loyal Customers,Aditya Pillai,33,Female,South,Corporate
+CUST0083,65,2,20874.14,3,1,1,5,Needs Attention,Arjun Iyer,62,Female,East,Consumer
+CUST0084,28,12,168352.66,4,4,3,11,Loyal Customers,Kiara Pillai,35,Male,Central,Corporate
+CUST0085,288,4,36763.95,1,2,1,4,Lost,Sai Rao,64,Male,Central,Consumer
+CUST0086,76,3,81944.16,3,2,2,7,Needs Attention,Saanvi Chauhan,41,Male,North,Consumer
+CUST0087,82,7,194354.24,3,3,3,9,Loyal Customers,Reyansh Pillai,43,Male,East,Consumer
+CUST0088,10,3,97590.22,5,2,2,9,New Customers,Reyansh Das,42,Male,West,Consumer
+CUST0089,132,6,429013.6,2,3,4,9,At Risk,Ira Joshi,62,Female,North,Corporate
+CUST0090,313,5,391209.9,1,2,4,7,Needs Attention,Aadhya Bose,58,Male,East,Consumer
+CUST0091,72,10,331641.44,3,4,4,11,Loyal Customers,Aadhya Reddy,46,Female,East,Consumer
+CUST0092,14,8,504182.7,5,4,5,14,Champions,Krishna Singh,32,Male,North,Consumer
+CUST0093,2,7,160009.2,5,3,3,11,Loyal Customers,Aditya Mehta,62,Female,Central,Consumer
+CUST0094,184,5,436341.70999999996,2,2,5,9,Needs Attention,Aarav Pillai,18,Male,East,Corporate
+CUST0095,2,7,217840.63999999998,5,3,3,11,Loyal Customers,Krishna Singh,42,Male,Central,Consumer
+CUST0096,210,5,323249.08999999997,2,2,4,8,Needs Attention,Aarav Gupta,24,Male,North,Consumer
+CUST0098,70,11,283402.78,3,4,4,11,Loyal Customers,Aditya Verma,41,Male,South,Corporate
+CUST0099,63,5,214487.31,3,3,3,9,Loyal Customers,Ananya Gupta,18,Female,West,Consumer
+CUST0100,210,7,482718.39,2,3,5,10,At Risk,Saanvi Singh,61,Male,East,Corporate
+CUST0101,19,8,157246.64,5,4,3,12,Loyal Customers,Ishaan Kapoor,25,Male,West,Small Business
+CUST0102,13,11,693343.97,5,4,5,14,Champions,Reyansh Pillai,41,Female,Central,Consumer
+CUST0103,43,4,125558.37,4,2,2,8,New Customers,Arjun Kapoor,28,Male,East,Consumer
+CUST0104,48,19,783728.8500000001,4,5,5,14,Champions,Krishna Kapoor,34,Male,Central,Consumer
+CUST0105,45,13,396027.54000000004,4,5,4,13,Champions,Myra Patel,25,Female,South,Consumer
+CUST0106,17,21,964065.95,5,5,5,15,Champions,Vihaan Reddy,52,Female,North,Corporate
+CUST0107,11,15,815090.64,5,5,5,15,Champions,Myra Joshi,52,Female,East,Small Business
+CUST0108,220,5,105083.24,2,3,2,7,At Risk,Myra Chauhan,50,Male,South,Consumer
+CUST0109,499,1,28751.57,1,1,1,3,Lost,Aadhya Verma,22,Male,South,Consumer
+CUST0110,12,5,44946.049999999996,5,3,1,9,Loyal Customers,Vihaan Verma,59,Female,East,Consumer
+CUST0111,178,6,84527.3,2,3,2,7,At Risk,Ira Mehta,56,Female,Central,Corporate
+CUST0112,45,6,95527.5,4,3,2,9,Loyal Customers,Vihaan Singh,58,Female,South,Consumer
+CUST0113,16,8,153859.16,5,4,3,12,Loyal Customers,Reyansh Patel,45,Male,West,Consumer
+CUST0114,167,3,8948.919999999998,2,2,1,5,Lost,Anika Malhotra,24,Female,South,Small Business
+CUST0115,29,13,246536.68,4,5,3,12,Loyal Customers,Arjun Chauhan,26,Female,Central,Corporate
+CUST0116,5,12,94694.51000000001,5,4,2,11,Loyal Customers,Sai Rao,25,Male,Central,Consumer
+CUST0117,54,5,104379.10999999999,4,3,2,9,Loyal Customers,Aadhya Singh,29,Male,West,Corporate
+CUST0118,11,15,338160.67000000004,5,5,4,14,Champions,Aditya Malhotra,51,Male,South,Corporate
+CUST0119,66,9,500534.51,3,4,5,12,Loyal Customers,Anika Reddy,50,Male,Central,Consumer
+CUST0120,21,16,370075.31,5,5,4,14,Champions,Vivaan Pillai,40,Male,East,Consumer
+CUST0121,574,1,3967.8,1,1,1,3,Lost,Aarav Gupta,41,Male,North,Consumer
+CUST0122,13,25,748007.29,5,5,5,15,Champions,Krishna Nair,54,Male,North,Consumer
+CUST0123,303,4,429271.15,1,2,4,7,Needs Attention,Myra Kapoor,52,Male,North,Corporate
+CUST0124,341,2,38826.59,1,1,1,3,Lost,Kiara Patel,61,Female,South,Small Business
+CUST0125,326,2,89529.59,1,1,2,4,Lost,Ira Verma,57,Female,West,Consumer
+CUST0126,221,4,435906.73,2,2,5,9,Needs Attention,Sai Kumar,39,Male,Central,Consumer
+CUST0127,512,1,66251.51,1,1,2,4,Lost,Aarav Kumar,44,Female,East,Consumer
+CUST0129,45,8,81400.72,4,4,2,10,Loyal Customers,Rohan Chauhan,18,Male,South,Corporate
+CUST0130,361,9,392338.43,1,4,4,9,At Risk,Anika Kapoor,52,Male,North,Consumer
+CUST0131,28,11,385576.78,4,4,4,12,Champions,Arjun Patel,54,Male,South,Consumer
+CUST0132,68,17,750211.93,3,5,5,13,Loyal Customers,Rohan Patel,64,Male,West,Consumer
+CUST0133,38,3,223613.82,4,2,3,9,New Customers,Vivaan Pillai,31,Female,West,Corporate
+CUST0134,66,11,575258.81,3,4,5,12,Loyal Customers,Vivaan Mehta,20,Female,Central,Consumer
+CUST0135,407,2,91804.93000000001,1,1,2,4,Lost,Vivaan Verma,18,Male,Central,Corporate
+CUST0136,11,10,134733.25,5,4,2,11,Loyal Customers,Riya Kapoor,22,Female,West,Consumer
+CUST0137,104,1,26933.5,3,1,1,5,Needs Attention,Saanvi Bose,43,Female,West,Corporate
+CUST0138,7,35,1053933.1,5,5,5,15,Champions,Sai Verma,31,Male,West,Corporate
+CUST0139,13,12,542727.24,5,4,5,14,Champions,Saanvi Gupta,56,Female,South,Consumer
+CUST0140,122,7,295173.94,2,3,4,9,At Risk,Sai Gupta,44,Female,West,Consumer
+CUST0141,485,2,9669.34,1,1,1,3,Lost,Priya Gupta,26,Female,East,Small Business
+CUST0142,24,20,480552.08999999997,4,5,5,14,Champions,Krishna Kumar,32,Male,North,Small Business
+CUST0143,1,13,509865.79,5,5,5,15,Champions,Vihaan Singh,32,Female,West,Consumer
+CUST0144,205,3,212021.15000000002,2,2,3,7,Needs Attention,Riya Verma,43,Male,North,Consumer
+CUST0145,352,2,98369.39,1,1,2,4,Lost,Priya Gupta,59,Female,South,Small Business
+CUST0146,190,9,270469.43,2,4,4,10,At Risk,Myra Bose,30,Female,North,Consumer
+CUST0147,228,5,142947.74,2,3,3,8,At Risk,Ananya Rao,49,Female,South,Consumer
+CUST0148,20,13,232811.41,5,5,3,13,Loyal Customers,Reyansh Mehta,56,Female,East,Small Business
+CUST0149,135,3,18701.82,2,2,1,5,Lost,Krishna Rao,49,Female,South,Consumer
+CUST0150,55,2,8086.17,4,1,1,6,New Customers,Ira Iyer,21,Female,South,Consumer
+CUST0151,24,12,261998.77000000002,4,4,4,12,Champions,Rohan Malhotra,47,Male,Central,Consumer
+CUST0152,158,4,99504.95999999999,2,2,2,6,Lost,Ananya Gupta,54,Male,West,Consumer
+CUST0153,169,7,252994.43,2,3,4,9,At Risk,Aarav Malhotra,40,Male,West,Consumer
+CUST0154,67,2,6160.610000000001,3,1,1,5,Needs Attention,Priya Reddy,56,Female,East,Corporate
+CUST0156,165,12,606646.97,2,4,5,11,At Risk,Reyansh Bose,32,Male,West,Consumer
+CUST0157,89,7,338555.67,3,3,4,10,Loyal Customers,Ishaan Iyer,60,Male,Central,Consumer
+CUST0158,29,8,197541.07,4,4,3,11,Loyal Customers,Diya Gupta,46,Female,West,Consumer
+CUST0159,292,7,197782.37,1,3,3,7,At Risk,Krishna Joshi,53,Female,Central,Small Business
+CUST0160,247,3,70187.12,2,2,2,6,Lost,Rohan Nair,30,Female,East,Consumer
+CUST0161,387,1,11052.26,1,1,1,3,Lost,Aadhya Pillai,49,Male,North,Consumer
+CUST0162,139,3,65869.37,2,2,2,6,Lost,Rohan Bose,24,Female,East,Small Business
+CUST0163,65,13,217749.48,3,5,3,11,Loyal Customers,Aarav Pillai,39,Female,East,Consumer
+CUST0164,57,12,687556.77,3,4,5,12,Loyal Customers,Rohan Reddy,45,Male,South,Consumer
+CUST0165,210,3,57684.59,2,2,2,6,Lost,Arjun Rao,19,Female,South,Consumer
+CUST0166,291,1,57983.4,1,1,2,4,Lost,Vihaan Reddy,59,Male,South,Consumer
+CUST0167,201,2,19245.0,2,1,1,4,Lost,Anika Iyer,62,Male,South,Consumer
+CUST0168,175,12,429853.36,2,4,4,10,At Risk,Ishaan Das,23,Female,Central,Consumer
+CUST0169,5,13,396339.88999999996,5,5,4,14,Champions,Priya Patel,45,Male,West,Corporate
+CUST0170,31,8,209694.33000000002,4,4,3,11,Loyal Customers,Ananya Patel,45,Male,North,Consumer
+CUST0171,17,16,541557.81,5,5,5,15,Champions,Ishaan Bose,61,Male,East,Consumer
+CUST0172,30,11,345017.91,4,4,4,12,Champions,Kiara Rao,61,Male,Central,Corporate
+CUST0174,35,6,240562.13,4,3,3,10,Loyal Customers,Myra Rao,47,Female,Central,Corporate
+CUST0176,64,2,4026.82,3,1,1,5,Needs Attention,Ananya Iyer,45,Female,East,Consumer
+CUST0177,84,11,332911.27,3,4,4,11,Loyal Customers,Ishaan Nair,42,Female,West,Corporate
+CUST0178,242,3,144570.04,2,2,3,7,Needs Attention,Aadhya Pillai,56,Female,South,Consumer
+CUST0179,69,6,385364.0,3,3,4,10,Loyal Customers,Myra Pillai,50,Female,West,Consumer
+CUST0180,2,3,114103.97,5,2,2,9,New Customers,Aarav Reddy,18,Male,East,Consumer
+CUST0181,7,5,136999.28999999998,5,3,2,10,Loyal Customers,Aditya Iyer,44,Male,East,Consumer
+CUST0182,642,1,2060.7,1,1,1,3,Lost,Anika Verma,30,Male,East,Corporate
+CUST0183,68,3,335689.81,3,2,4,9,Needs Attention,Diya Pillai,58,Male,North,Consumer
+CUST0184,16,5,141592.96,5,3,3,11,Loyal Customers,Arjun Chauhan,20,Male,West,Consumer
+CUST0185,35,5,242944.44,4,3,3,10,Loyal Customers,Arjun Verma,56,Male,West,Consumer
+CUST0186,37,9,931733.26,4,4,5,13,Champions,Rohan Joshi,23,Female,Central,Corporate
+CUST0187,567,1,4969.28,1,1,1,3,Lost,Vivaan Joshi,25,Female,Central,Consumer
+CUST0188,712,1,19732.02,1,1,1,3,Lost,Reyansh Singh,44,Female,Central,Small Business
+CUST0189,318,2,116461.92,1,1,2,4,Lost,Vihaan Joshi,26,Male,East,Consumer
+CUST0190,113,9,409296.85000000003,2,4,4,10,At Risk,Anika Chauhan,54,Male,West,Corporate
+CUST0191,19,12,470653.85,5,4,5,14,Champions,Priya Iyer,50,Female,East,Small Business
+CUST0192,14,4,141870.12,5,2,3,10,New Customers,Krishna Nair,59,Female,North,Corporate
+CUST0193,329,6,155526.32,1,3,3,7,At Risk,Sai Chauhan,61,Male,Central,Small Business
+CUST0194,4,13,559435.73,5,5,5,15,Champions,Aarav Nair,41,Female,East,Consumer
+CUST0195,50,3,61440.53,4,2,2,8,New Customers,Ananya Chauhan,32,Male,East,Consumer
+CUST0196,98,6,171736.05,3,3,3,9,Loyal Customers,Krishna Rao,49,Male,North,Consumer
+CUST0197,1,20,692283.79,5,5,5,15,Champions,Sai Reddy,49,Male,South,Consumer
+CUST0198,111,8,196282.48,3,4,3,10,Loyal Customers,Ira Verma,41,Male,West,Consumer
+CUST0199,24,5,318810.53,4,3,4,11,Loyal Customers,Kiara Singh,58,Female,South,Consumer
+CUST0200,41,16,876461.83,4,5,5,14,Champions,Reyansh Malhotra,29,Female,Central,Consumer
+CUST0201,55,14,770199.52,4,5,5,14,Champions,Diya Das,56,Male,East,Consumer
+CUST0202,196,2,49220.64,2,1,1,4,Lost,Krishna Singh,19,Female,North,Small Business
+CUST0203,18,6,263455.99,5,3,4,12,Loyal Customers,Aarav Patel,20,Female,North,Consumer
+CUST0204,26,5,322942.98,4,3,4,11,Loyal Customers,Ira Mehta,54,Female,West,Corporate
+CUST0205,4,6,215843.56,5,3,3,11,Loyal Customers,Ishaan Gupta,34,Male,South,Corporate
+CUST0206,160,3,191681.02000000002,2,2,3,7,Needs Attention,Ishaan Joshi,19,Male,West,Small Business
+CUST0207,508,3,33971.37,1,2,1,4,Lost,Saanvi Kumar,19,Male,East,Corporate
+CUST0208,19,9,593977.41,5,4,5,14,Champions,Anika Mehta,45,Male,West,Corporate
+CUST0209,306,2,145173.63999999998,1,1,3,5,Needs Attention,Aarav Reddy,40,Male,North,Small Business
+CUST0210,40,22,335810.4,4,5,4,13,Champions,Ishaan Nair,54,Female,North,Small Business
+CUST0211,91,7,118747.82,3,3,2,8,Loyal Customers,Riya Rao,49,Male,Central,Consumer
+CUST0213,88,8,253712.16,3,4,4,11,Loyal Customers,Priya Chauhan,18,Male,East,Consumer
+CUST0214,20,4,48884.83,5,2,1,8,New Customers,Diya Mehta,36,Male,South,Consumer
+CUST0215,11,9,300574.23,5,4,4,13,Champions,Myra Bose,19,Male,West,Corporate
+CUST0216,77,7,231257.66,3,3,3,9,Loyal Customers,Vihaan Kumar,61,Male,East,Corporate
+CUST0217,220,4,43346.81999999999,2,2,1,5,Lost,Riya Patel,43,Male,Central,Corporate
+CUST0218,51,8,88062.34,4,4,2,10,Loyal Customers,Ishaan Verma,49,Male,West,Consumer
+CUST0219,222,5,80838.17000000001,2,3,2,7,At Risk,Myra Sharma,23,Male,Central,Small Business
+CUST0221,139,7,95259.54,2,3,2,7,At Risk,Reyansh Joshi,21,Male,South,Corporate
+CUST0222,514,1,54350.58,1,1,2,4,Lost,Myra Gupta,28,Male,East,Small Business
+CUST0223,56,39,1572266.25,3,5,5,13,Loyal Customers,Ananya Mehta,34,Male,West,Corporate
+CUST0224,56,2,17795.7,3,1,1,5,Needs Attention,Vihaan Das,55,Female,North,Consumer
+CUST0225,170,7,430235.12,2,3,4,9,At Risk,Saanvi Das,41,Male,North,Corporate
+CUST0226,32,8,243731.24,4,4,3,11,Loyal Customers,Myra Mehta,22,Female,West,Consumer
+CUST0227,646,1,4800.41,1,1,1,3,Lost,Ira Das,51,Female,West,Consumer
+CUST0228,78,23,1061521.47,3,5,5,13,Loyal Customers,Anika Iyer,23,Male,West,Corporate
+CUST0229,123,5,205433.65000000002,2,3,3,8,At Risk,Reyansh Chauhan,39,Female,North,Consumer
+CUST0230,21,17,889362.35,5,5,5,15,Champions,Ira Nair,28,Female,North,Corporate
+CUST0231,323,2,3825.9500000000003,1,1,1,3,Lost,Priya Das,33,Male,West,Consumer
+CUST0232,460,3,64201.99,1,2,2,5,Lost,Ira Pillai,50,Male,Central,Small Business
+CUST0233,515,2,6382.0199999999995,1,1,1,3,Lost,Aarav Das,26,Female,Central,Consumer
+CUST0234,154,13,805820.08,2,5,5,12,At Risk,Rohan Patel,23,Male,South,Small Business
+CUST0236,136,2,53421.95,2,1,2,5,Lost,Aadhya Malhotra,46,Male,Central,Consumer
+CUST0237,23,29,835474.5,5,5,5,15,Champions,Aadhya Patel,20,Female,North,Consumer
+CUST0238,21,2,58635.71,5,1,2,8,New Customers,Saanvi Kapoor,37,Male,Central,Small Business
+CUST0239,297,2,113949.37000000001,1,1,2,4,Lost,Sai Gupta,53,Female,South,Consumer
+CUST0240,255,3,3256.44,1,2,1,4,Lost,Rohan Bose,36,Female,South,Consumer
+CUST0241,2,33,1252509.95,5,5,5,15,Champions,Priya Mehta,43,Male,East,Consumer
+CUST0243,267,4,51516.52,1,2,1,4,Lost,Rohan Singh,36,Male,North,Corporate
+CUST0244,52,9,211251.64,4,4,3,11,Loyal Customers,Reyansh Iyer,37,Male,North,Corporate
+CUST0245,43,4,165955.62,4,2,3,9,New Customers,Aarav Verma,49,Male,West,Consumer
+CUST0246,85,7,290016.99,3,3,4,10,Loyal Customers,Krishna Kapoor,24,Female,North,Consumer
+CUST0247,176,3,41025.44,2,2,1,5,Lost,Priya Gupta,58,Male,East,Corporate
+CUST0248,313,2,44367.37,1,1,1,3,Lost,Aadhya Chauhan,50,Female,East,Consumer
+CUST0249,44,8,199667.16999999998,4,4,3,11,Loyal Customers,Riya Patel,57,Female,North,Consumer
+CUST0250,34,18,691707.1900000001,4,5,5,14,Champions,Ira Kapoor,56,Female,North,Small Business
+CUST0251,36,7,96233.15,4,3,2,9,Loyal Customers,Ira Singh,35,Female,West,Corporate
+CUST0252,49,9,298304.33999999997,4,4,4,12,Champions,Arjun Sharma,57,Female,North,Corporate
+CUST0253,149,1,9571.7,2,1,1,4,Lost,Vihaan Chauhan,18,Male,West,Corporate
+CUST0254,74,2,16159.36,3,1,1,5,Needs Attention,Krishna Nair,28,Male,West,Consumer
+CUST0255,193,5,169977.32,2,3,3,8,At Risk,Saanvi Malhotra,45,Male,North,Corporate
+CUST0256,517,1,25571.2,1,1,1,3,Lost,Vivaan Pillai,42,Male,South,Consumer
+CUST0257,391,3,166119.3,1,2,3,6,Needs Attention,Krishna Reddy,40,Male,South,Consumer
+CUST0258,34,4,81892.32,4,2,2,8,New Customers,Aadhya Iyer,48,Male,West,Consumer
+CUST0259,34,7,192519.89,4,3,3,10,Loyal Customers,Aadhya Bose,47,Female,North,Consumer
+CUST0260,83,3,51934.62999999999,3,2,1,6,Needs Attention,Anika Mehta,59,Female,South,Corporate
+CUST0261,97,6,89251.87,3,3,2,8,Loyal Customers,Aadhya Bose,52,Male,North,Consumer
+CUST0262,13,20,602315.97,5,5,5,15,Champions,Myra Pillai,24,Male,North,Consumer
+CUST0263,38,4,311386.74,4,2,4,10,New Customers,Aadhya Nair,33,Male,North,Consumer
+CUST0264,16,17,506734.18,5,5,5,15,Champions,Kiara Malhotra,43,Male,Central,Consumer
+CUST0265,5,13,343934.32,5,5,4,14,Champions,Ishaan Singh,19,Male,North,Corporate
+CUST0266,278,1,3128.05,1,1,1,3,Lost,Ishaan Bose,18,Female,Central,Consumer
+CUST0267,6,23,971595.0,5,5,5,15,Champions,Kiara Singh,29,Male,West,Corporate
+CUST0268,87,7,355357.34,3,3,4,10,Loyal Customers,Ishaan Malhotra,22,Female,South,Consumer
+CUST0269,20,10,87428.58,5,4,2,11,Loyal Customers,Aditya Das,54,Female,South,Consumer
+CUST0270,74,4,188108.18,3,2,3,8,Needs Attention,Krishna Rao,49,Male,South,Corporate
+CUST0271,274,5,73807.05,1,3,2,6,At Risk,Ananya Mehta,26,Female,South,Consumer
+CUST0272,83,4,154735.53,3,2,3,8,Needs Attention,Anika Gupta,58,Female,South,Corporate
+CUST0273,52,6,99722.50000000001,4,3,2,9,Loyal Customers,Arjun Iyer,52,Male,South,Consumer
+CUST0274,45,10,603545.16,4,4,5,13,Champions,Krishna Kumar,36,Male,South,Consumer
+CUST0275,29,14,640497.88,4,5,5,14,Champions,Arjun Patel,33,Female,West,Small Business
+CUST0276,90,4,281669.3,3,2,4,9,Needs Attention,Aditya Chauhan,20,Female,North,Consumer
+CUST0277,162,13,365811.77999999997,2,5,4,11,At Risk,Myra Mehta,37,Female,East,Consumer
+CUST0278,181,1,33503.04,2,1,1,4,Lost,Anika Malhotra,41,Female,Central,Corporate
+CUST0279,292,6,26638.35,1,3,1,5,At Risk,Myra Verma,50,Female,East,Consumer
+CUST0280,70,15,682712.1,3,5,5,13,Loyal Customers,Reyansh Chauhan,41,Female,East,Corporate
+CUST0281,141,4,110250.28,2,2,2,6,Lost,Ira Sharma,28,Female,North,Consumer
+CUST0282,367,1,3434.44,1,1,1,3,Lost,Riya Kumar,25,Female,North,Small Business
+CUST0284,509,2,23072.920000000002,1,1,1,3,Lost,Diya Das,55,Male,South,Corporate
+CUST0285,27,24,381561.01,4,5,4,13,Champions,Ira Chauhan,57,Female,West,Small Business
+CUST0286,93,10,166376.44,3,4,3,10,Loyal Customers,Anika Pillai,37,Male,South,Consumer
+CUST0287,39,24,806561.37,4,5,5,14,Champions,Priya Singh,52,Male,West,Small Business
+CUST0288,122,5,233798.58,2,3,3,8,At Risk,Kiara Singh,42,Female,West,Consumer
+CUST0289,300,4,188823.25000000003,1,2,3,6,Needs Attention,Ishaan Chauhan,52,Male,East,Consumer
+CUST0290,37,5,148518.48,4,3,3,10,Loyal Customers,Kiara Sharma,42,Male,East,Consumer
+CUST0291,118,9,390329.52,2,4,4,10,At Risk,Ira Mehta,46,Female,West,Consumer
+CUST0292,12,1,18657.3,5,1,1,7,New Customers,Ira Nair,35,Female,West,Consumer
+CUST0293,81,13,240079.01,3,5,3,11,Loyal Customers,Aadhya Iyer,63,Male,South,Corporate
+CUST0294,15,7,308437.65,5,3,4,12,Loyal Customers,Priya Pillai,35,Female,South,Corporate
+CUST0295,331,5,145910.89,1,3,3,7,At Risk,Aarav Kumar,19,Female,East,Small Business
+CUST0296,3,23,669199.51,5,5,5,15,Champions,Riya Sharma,52,Male,North,Consumer
+CUST0297,57,9,305118.19,3,4,4,11,Loyal Customers,Aditya Chauhan,33,Male,West,Corporate
+CUST0298,1,9,265397.79,5,4,4,13,Champions,Arjun Malhotra,58,Female,South,Consumer
+CUST0299,491,3,9703.71,1,2,1,4,Lost,Sai Verma,53,Male,East,Consumer
+CUST0300,30,7,160051.55,4,3,3,10,Loyal Customers,Ishaan Kumar,50,Male,South,Consumer
+CUST0301,91,7,196288.28999999998,3,3,3,9,Loyal Customers,Ananya Patel,21,Female,West,Consumer
+CUST0302,131,2,65963.23000000001,2,1,2,5,Lost,Aadhya Mehta,50,Male,West,Corporate
+CUST0304,19,15,715673.54,5,5,5,15,Champions,Ishaan Chauhan,38,Male,North,Consumer
+CUST0305,230,1,189.27,2,1,1,4,Lost,Ishaan Gupta,37,Female,Central,Consumer
+CUST0306,68,10,583088.97,3,4,5,12,Loyal Customers,Kiara Sharma,25,Male,East,Consumer
+CUST0307,19,20,780440.5700000001,5,5,5,15,Champions,Anika Verma,24,Female,South,Consumer
+CUST0308,17,15,421109.58,5,5,4,14,Champions,Diya Singh,20,Male,East,Small Business
+CUST0309,384,2,7229.57,1,1,1,3,Lost,Aditya Verma,34,Female,West,Consumer
+CUST0310,117,11,226213.50999999998,2,4,3,9,At Risk,Aarav Singh,50,Male,Central,Consumer
+CUST0311,589,1,21530.58,1,1,1,3,Lost,Reyansh Sharma,29,Female,Central,Consumer
+CUST0312,255,1,8132.36,1,1,1,3,Lost,Priya Iyer,39,Male,Central,Corporate
+CUST0313,24,8,338352.96,4,4,4,12,Champions,Krishna Iyer,39,Female,East,Small Business
+CUST0314,289,4,42668.71,1,2,1,4,Lost,Kiara Reddy,63,Female,West,Corporate
+CUST0315,385,2,250166.69,1,1,4,6,Needs Attention,Riya Patel,47,Male,South,Corporate
+CUST0316,76,9,335817.43,3,4,4,11,Loyal Customers,Aadhya Rao,55,Female,South,Consumer
+CUST0317,112,2,31892.010000000002,2,1,1,4,Lost,Diya Nair,55,Male,East,Consumer
+CUST0318,104,5,41068.5,3,3,1,7,Loyal Customers,Priya Reddy,62,Male,Central,Small Business
+CUST0319,34,7,111905.83,4,3,2,9,Loyal Customers,Sai Das,25,Male,North,Corporate
+CUST0320,12,13,135186.21000000002,5,5,2,12,Loyal Customers,Vihaan Sharma,44,Male,East,Corporate
+CUST0321,124,7,265979.09,2,3,4,9,At Risk,Rohan Kumar,44,Male,East,Corporate
+CUST0322,303,2,14045.64,1,1,1,3,Lost,Ira Patel,51,Male,West,Corporate
+CUST0323,121,5,189202.59,2,3,3,8,At Risk,Aditya Singh,38,Female,South,Corporate
+CUST0324,51,3,22214.33,4,2,1,7,New Customers,Vihaan Das,47,Male,East,Small Business
+CUST0326,24,15,492562.79,4,5,5,14,Champions,Riya Verma,45,Male,Central,Corporate
+CUST0327,436,1,4977.5,1,1,1,3,Lost,Diya Pillai,64,Male,Central,Corporate
+CUST0328,29,3,142273.36,4,2,3,9,New Customers,Myra Joshi,50,Male,North,Consumer
+CUST0329,17,11,217778.07,5,4,3,12,Loyal Customers,Aditya Bose,22,Female,West,Corporate
+CUST0330,25,7,587136.01,4,3,5,12,Loyal Customers,Ananya Sharma,36,Male,North,Consumer
+CUST0331,9,6,164827.78999999998,5,3,3,11,Loyal Customers,Myra Kapoor,21,Male,Central,Consumer
+CUST0332,178,2,144044.78,2,1,3,6,Needs Attention,Vihaan Chauhan,52,Male,South,Small Business
+CUST0333,195,8,206341.62,2,4,3,9,At Risk,Diya Malhotra,34,Male,Central,Consumer
+CUST0334,7,2,120431.43000000001,5,1,2,8,New Customers,Arjun Chauhan,61,Female,West,Consumer
+CUST0336,76,10,416480.67000000004,3,4,4,11,Loyal Customers,Ishaan Pillai,47,Female,West,Consumer
+CUST0337,25,16,576068.25,4,5,5,14,Champions,Kiara Malhotra,46,Female,West,Corporate
+CUST0338,32,11,582477.8,4,4,5,13,Champions,Myra Rao,63,Male,West,Consumer
+CUST0339,92,16,434825.51999999996,3,5,5,13,Loyal Customers,Ananya Singh,23,Female,West,Consumer
+CUST0340,3,6,198276.57,5,3,3,11,Loyal Customers,Aditya Rao,52,Male,West,Consumer
+CUST0341,73,10,466841.71,3,4,5,12,Loyal Customers,Aadhya Singh,58,Female,South,Corporate
+CUST0342,9,5,132705.37,5,3,2,10,Loyal Customers,Aadhya Kumar,54,Male,North,Corporate
+CUST0343,279,3,134980.1,1,2,2,5,Lost,Ananya Sharma,41,Female,East,Consumer
+CUST0344,404,3,77764.92000000001,1,2,2,5,Lost,Kiara Mehta,46,Male,North,Consumer
+CUST0345,420,2,58565.37,1,1,2,4,Lost,Sai Kapoor,63,Male,West,Consumer
+CUST0346,318,5,55839.83,1,3,2,6,At Risk,Reyansh Joshi,48,Male,South,Corporate
+CUST0347,6,19,1020478.59,5,5,5,15,Champions,Ishaan Mehta,52,Female,Central,Corporate
+CUST0348,47,6,113898.06999999999,4,3,2,9,Loyal Customers,Ishaan Rao,50,Female,South,Consumer
+CUST0349,227,2,28643.54,2,1,1,4,Lost,Anika Sharma,38,Female,West,Consumer
+CUST0350,125,5,154475.5,2,3,3,8,At Risk,Saanvi Patel,49,Male,South,Consumer
+CUST0351,28,10,284098.38,4,4,4,12,Champions,Aditya Singh,40,Female,South,Small Business
+CUST0352,161,2,202366.88999999998,2,1,3,6,Needs Attention,Myra Kapoor,50,Male,West,Consumer
+CUST0353,24,9,206177.41,4,4,3,11,Loyal Customers,Anika Singh,20,Male,South,Consumer
+CUST0354,348,2,6203.72,1,2,1,4,Lost,Kiara Kapoor,35,Male,East,Consumer
+CUST0355,72,7,136594.74,3,4,2,9,Loyal Customers,Aadhya Sharma,42,Female,East,Consumer
+CUST0356,90,4,34283.78,3,2,1,6,Needs Attention,Aditya Das,59,Male,South,Corporate
+CUST0357,96,9,490824.51,3,4,5,12,Loyal Customers,Krishna Kumar,48,Female,Central,Consumer
+CUST0358,163,4,123496.45999999999,2,2,2,6,Lost,Krishna Das,20,Female,West,Corporate
+CUST0359,280,1,47042.1,1,1,1,3,Lost,Riya Joshi,57,Male,East,Corporate
+CUST0361,607,1,7706.44,1,1,1,3,Lost,Saanvi Joshi,41,Male,South,Consumer
+CUST0363,210,3,53202.17,2,2,2,6,Lost,Ananya Joshi,64,Male,North,Consumer
+CUST0364,84,10,255955.65,3,4,4,11,Loyal Customers,Aadhya Rao,39,Male,East,Consumer
+CUST0365,57,6,565148.11,3,3,5,11,Loyal Customers,Rohan Rao,40,Female,South,Small Business
+CUST0366,527,4,75273.34000000001,1,2,2,5,Lost,Krishna Reddy,19,Male,West,Consumer
+CUST0368,320,2,116850.09000000001,1,2,2,5,Lost,Vihaan Pillai,59,Female,West,Consumer
+CUST0369,28,14,429979.56,4,5,4,13,Champions,Sai Patel,19,Female,South,Small Business
+CUST0370,8,3,59788.14,5,2,2,9,New Customers,Reyansh Kapoor,43,Female,Central,Consumer
+CUST0371,33,4,308786.8,4,2,4,10,New Customers,Ishaan Bose,34,Female,Central,Consumer
+CUST0372,73,14,697518.41,3,5,5,13,Loyal Customers,Priya Das,57,Male,Central,Consumer
+CUST0373,138,10,386272.5,2,4,4,10,At Risk,Vihaan Patel,50,Male,North,Consumer
+CUST0374,3,15,363687.89,5,5,4,14,Champions,Rohan Singh,26,Female,West,Consumer
+CUST0375,55,1,9743.28,4,1,1,6,New Customers,Diya Nair,60,Female,Central,Consumer
+CUST0376,41,17,590673.96,4,5,5,14,Champions,Rohan Sharma,56,Male,North,Consumer
+CUST0377,388,1,2132.77,1,1,1,3,Lost,Anika Iyer,46,Male,West,Consumer
+CUST0378,57,2,54302.34,3,2,2,7,Needs Attention,Ishaan Verma,59,Male,South,Consumer
+CUST0379,70,11,386855.55000000005,3,4,4,11,Loyal Customers,Vivaan Pillai,43,Female,North,Consumer
+CUST0380,3,20,812679.73,5,5,5,15,Champions,Rohan Iyer,52,Male,East,Consumer
+CUST0381,28,6,148176.95,4,3,3,10,Loyal Customers,Kiara Reddy,42,Male,North,Consumer
+CUST0382,222,4,98981.79,2,2,2,6,Lost,Aarav Das,41,Male,North,Corporate
+CUST0383,98,5,58045.31,3,3,2,8,Loyal Customers,Kiara Kapoor,30,Male,West,Consumer
+CUST0384,12,22,742488.97,5,5,5,15,Champions,Aadhya Mehta,24,Female,South,Consumer
+CUST0385,463,2,7361.88,1,2,1,4,Lost,Sai Verma,53,Male,East,Consumer
+CUST0386,80,12,248112.97,3,5,4,12,Loyal Customers,Ishaan Kapoor,62,Female,Central,Small Business
+CUST0387,20,15,952011.31,5,5,5,15,Champions,Vihaan Gupta,37,Male,Central,Corporate
+CUST0388,89,10,250564.06,3,4,4,11,Loyal Customers,Ira Kapoor,18,Female,North,Consumer
+CUST0389,9,7,196926.7,5,4,3,12,Loyal Customers,Aditya Verma,25,Male,West,Consumer
+CUST0390,54,7,257057.34999999998,4,4,4,12,Champions,Arjun Iyer,63,Male,West,Small Business
+CUST0392,36,17,317153.91,4,5,4,13,Champions,Aditya Singh,31,Female,East,Consumer
+CUST0393,90,3,162880.66,3,2,3,8,Needs Attention,Vihaan Pillai,29,Female,South,Consumer
+CUST0394,25,17,488397.17,4,5,5,14,Champions,Myra Singh,40,Female,East,Consumer
+CUST0395,632,1,51747.7,1,1,1,3,Lost,Saanvi Kumar,32,Female,South,Small Business
+CUST0396,74,33,893339.27,3,5,5,13,Loyal Customers,Aadhya Malhotra,45,Male,Central,Corporate
+CUST0397,70,8,295813.23,3,4,4,11,Loyal Customers,Rohan Chauhan,51,Female,South,Consumer
+CUST0399,457,2,130791.45000000001,1,2,2,5,Lost,Priya Reddy,49,Female,North,Small Business
+CUST0400,21,13,330197.91,5,5,4,14,Champions,Reyansh Patel,40,Female,North,Small Business
